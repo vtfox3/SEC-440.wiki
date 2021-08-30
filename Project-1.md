@@ -1,4 +1,4 @@
-## Configuring vyos1
+## Configuring [[vyos1]]
 * Default user/pwd for vyos is located in "default vm password" document - this is changed and new passwords on my phone
 ```
 configure
