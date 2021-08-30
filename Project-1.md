@@ -1,6 +1,8 @@
 ## Configuring vyos1
-* Default user/pwd for vyos1 won't change over the course of this project - **true for all machines**
-* Configure the eth0 interface to correspond with the address of vyos1 on the "SEC440 Network Assignments" google-sheet
+* Default user/pwd for vyos is located in "default vm password" document - this is changed and new passwords on my phone
+* Configure the interfaces 
+* only allow ssh on lan
+* create nat source rules
 
 # **Networking**
 Network Adapter 1: SEC440-WAN
