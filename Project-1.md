@@ -4,10 +4,10 @@
 * only allow ssh on lan
 * create nat source rules
 
-# **Networking**
-Network Adapter 1: SEC440-WAN
-Network Adapter 2: SEC440-LAN
-Network Adapter 3: SEC440-OPT
+# **Networking**  
+Network Adapter 1: SEC440-WAN  
+Network Adapter 2: SEC440-LAN  
+Network Adapter 3: SEC440-OPT  
 
 1. Configure hostname
 ```
