@@ -1,5 +1,11 @@
 ## Configuring vyos1
 * Default user/pwd for vyos is located in "default vm password" document - this is changed and new passwords on my phone
+```
+configure
+set system login user <name> authentication plaintext-password <password>
+commit
+save
+```
 * Configure the interfaces 
 * only allow ssh on lan
 * create nat source rules
