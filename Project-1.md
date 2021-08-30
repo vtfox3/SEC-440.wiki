@@ -13,9 +13,6 @@ Network Adapter 3: SEC440-OPT
 ```
 configure
 set system host-name vyos1-yourname
-commit
-save
-exit
 ```
 
 2. Configure eth0 10.0.17.19/24
@@ -36,7 +33,11 @@ set interfaces ethernet eth1 description SEC440-LAN
 set interfaces ethernet eth2 address 10.0.6.2/24
 set interfaces ethernet eth2 description OPT-VRRP
 ```
-
+5. Commit, Save
+```
+commit
+save
+```
 ---
 ## Configuring xubuntu-wan
 * Edit network Connections -> Wired Connection 1 -> IPv4 Settings -- and add a new static address (manual) using the sec440 network assignments sheet
