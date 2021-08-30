@@ -1,8 +1,8 @@
-# Projects
+## Projects
 * [[Project 1]]
 ---
-# Project Proofs
+## Project Proofs
 * [[Project Proof 1]]
 ---
-# Assignments
+## Assignments
 [[Assignment 1]]
