@@ -69,3 +69,7 @@ set high-availability vrrp group langroup9 priority 200
 set high-availability vrrp group wangroup9 priority 200
 ```
 preemption - if master router fails, preemption delay is the time between the failure and when the master status is transferred to the backup router
+```
+set high-availability vrrp group wangroup9 preempt-delay 10
+set high-availability vrrp group langroup9 preempt-delay 10
+```
