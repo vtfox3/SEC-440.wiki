@@ -63,3 +63,8 @@ set high-availability vrrp group langroup9 vrid 10
 set high-availability vrrp group langroup9 interface eth1
 set high-availability vrrp group langroup9 virtual-address 10.0.5.1/24
 ```
+setting priority - vyos1 will have higher priority than vyos2
+```
+set high-availability vrrp group langroup9 priority 200
+set high-availability vrrp group wangroup9 priority 200
+```
