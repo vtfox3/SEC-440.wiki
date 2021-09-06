@@ -49,3 +49,29 @@ set service dns forwarding listen-address 10.0.5.2
 set service dns forwarding system
 set service ssh listen-address 10.0.5.2
 ``` 
+## High availability setup
+
+to view vrrp status ``` run show vrrp ```  
+  
+wan
+```
+set high-availability vrrp group wangroup9 vrid 159
+set high-availability vrrp group wangroup9 interface eth0
+set high-availability vrrp group wangroup9 virtual-address 10.0.17.109/24
+```
+lan
+```
+set high-availability vrrp group langroup9 vrid 10
+set high-availability vrrp group langroup9 interface eth1
+set high-availability vrrp group langroup9 virtual-address 10.0.5.1/24
+```
+setting priority - vyos1 will have higher priority than vyos2
+```
+set high-availability vrrp group langroup9 priority 100
+set high-availability vrrp group wangroup9 priority 100
+```
+preemption - if master router fails, preemption delay is the time between the failure and when the master status is transferred to the backup router
+```
+set high-availability vrrp group wangroup9 preempt-delay 10
+set high-availability vrrp group langroup9 preempt-delay 10
+```
