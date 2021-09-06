@@ -7,4 +7,5 @@ Make sure to secure ssh
 ```
 sudo vi /etc/ssh/sshd_config
 -> Then change "#PermitRootLogin yes" to "PermitRootLogin no"
+sudo systemctl reload sshd
 ```
