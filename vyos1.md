@@ -52,7 +52,7 @@ set service ssh listen-address 10.0.5.2
 
 ## High availability setup
 
-to view vrrp status ``` run show vrrp ```
+to view vrrp status ``` run show vrrp ```  
 wan
 ```
 set high-availability vrrp group wangroup9 vrid 159
