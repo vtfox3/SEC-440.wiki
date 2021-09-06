@@ -51,13 +51,13 @@ set service ssh listen-address 10.0.5.2
 ``` 
 
 ## High availability setup
-lan
+wan
 ```
 set high-availability vrrp group wangroup9 vrid 159
 set high-availability vrrp group wangroup9 interface eth0
 set high-availability vrrp group wangroup9 virtual-address 10.0.17.109/24
 ```
-wan
+lan
 ```
 set high-availability vrrp group langroup9 vrid 10
 set high-availability vrrp group langroup9 interface eth1
