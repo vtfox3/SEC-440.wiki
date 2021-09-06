@@ -56,3 +56,8 @@ set high-availability vrrp group wangroup9 vrid 159
 set high-availability vrrp group wangroup9 interface eth0
 set high-availability vrrp group wangroup9 virtual-address 10.0.17.109/24
 ```
+```
+set high-availability vrrp group langroup9 vrid 10
+set high-availability vrrp group langroup9 interface eth1
+set high-availability vrrp group langroup9 virtual-address 10.0.5.1/24
+```
