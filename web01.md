@@ -1,0 +1,4 @@
+## Networking:  
+Edit connections via nmtui - make sure you activate ens192 connection, sometimes this isn't auto-connected  
+set hostname "web01-james"  
+Manually set ipv4 address to 10.0.5.100/24, gateway and dns servers to 10.0.5.2
