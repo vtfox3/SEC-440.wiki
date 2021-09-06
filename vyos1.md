@@ -49,3 +49,10 @@ set service dns forwarding listen-address 10.0.5.2
 set service dns forwarding system
 set service ssh listen-address 10.0.5.2
 ``` 
+
+## High availability setup
+```
+set high-availability vrrp group Foo vrid 10
+set high-availability vrrp group Foo interface eth0
+set high-availability vrrp group Foo virtual-address /24
+```
