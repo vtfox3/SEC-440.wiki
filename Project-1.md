@@ -5,3 +5,5 @@
 ## Configuring [[xubuntu-wan]]
 ---
 ## Configuring [[xubuntu-lan]]
+---
+## Configuring [[web01]]
