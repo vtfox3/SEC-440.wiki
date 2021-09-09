@@ -20,4 +20,6 @@ set up httpd
 yum install httpd
 ```
 
-## configuring mfa:
+## Configuring MFA:
+1. install repository
+```sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm```
