@@ -30,3 +30,6 @@ sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noa
 sudo yum install google-authenticator
 ```
 use authenticator app on chrome web store
+
+## redundant-ing 
+change gateway and dns to lan VIP (10.0.5.1)
