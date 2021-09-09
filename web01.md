@@ -22,5 +22,10 @@ yum install httpd
 
 ## Configuring MFA:
 1. install repository
-```sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm```
-2. install google authenticator ```sudo yum install google-authenticator```
+```
+sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+```
+2. install google authenticator 
+```
+sudo yum install google-authenticator
+```
