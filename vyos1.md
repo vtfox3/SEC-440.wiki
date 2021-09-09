@@ -88,3 +88,12 @@ set service dns forwarding allow-from 10.0.5.0/24
 commit
 save 
 ```
+
+setting up redundant forwarding
+```
+set service dns forwarding allow-from 10.0.17.0/24
+set service dns forwarding listen-address 10.0.5.1
+set service dns forwarding listen-address 10.0.17.109
+commit
+save
+```
