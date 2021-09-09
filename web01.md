@@ -9,3 +9,7 @@ sudo vi /etc/ssh/sshd_config
 -> Then change "#PermitRootLogin yes" to "PermitRootLogin no"
 sudo systemctl reload sshd
 ```
+set up httpd
+```
+yum install httpd
+```
