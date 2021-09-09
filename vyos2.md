@@ -80,3 +80,10 @@ preemption - if master router fails, preemption delay is the time between the fa
 set high-availability vrrp group wangroup9 preempt-delay 10
 set high-availability vrrp group langroup9 preempt-delay 10
 ```
+set dns forwarder for web01 (do the same on vyos1)
+```
+set service dns forwarding listen-address 10.0.5.2
+set service dns forwarding allow-from 10.0.5.0/24
+commit
+save 
+```
