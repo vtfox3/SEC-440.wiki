@@ -53,7 +53,7 @@ Do you want to enable rate-limiting (y/n) ```y```
 ``` sudo systemctl restart sshd.service```
 
 
-use authenticator app on chrome web store
+4. Add authenticator from chrome webstore and input your secret key to connect. Use this authenticator when attempting to ssh into web01
 
 ## redundant-ing 
 change gateway and dns to lan VIP (10.0.5.1)
