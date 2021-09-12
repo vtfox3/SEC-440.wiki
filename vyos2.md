@@ -52,7 +52,7 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set service dns forwarding allow-from 10.0.5.0/24
 set service dns forwarding listen-address 10.0.5.2
 set service dns forwarding system
-set service ssh listen-address 10.0.5.2
+set service ssh listen-address 10.0.5.3
 ``` 
 ## High availability setup
 
