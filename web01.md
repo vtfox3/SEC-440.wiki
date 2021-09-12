@@ -48,8 +48,8 @@ By default, this limits attackers to no more than 3 login attempts every 30s.
 Do you want to enable rate-limiting (y/n) ```y```
 
 3. Configuring OpenSSH
-``` sudo vi /etc/pam.d/sshd``` and add the lines "auth required pam_google_authenticator.so nullok" and "auth required pam_unix.so no_warn try_first_pass"  
-``` sudo vi /etc/ssh/sshd_config``` and uncomment the line "ChallengeResponseAuthentication yes" and comment out "ChallengeResponseAuthentication no"  
+``` sudo vi /etc/pam.d/sshd``` and add the lines **"auth required pam_google_authenticator.so nullok"** and **"auth required pam_unix.so no_warn try_first_pass"**  
+``` sudo vi /etc/ssh/sshd_config``` and uncomment the line **"ChallengeResponseAuthentication yes"** and comment out **"ChallengeResponseAuthentication no"**  
 ``` sudo systemctl restart sshd.service```
 
 
