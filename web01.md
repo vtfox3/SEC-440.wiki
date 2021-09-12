@@ -30,7 +30,7 @@ sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noa
 ```
 sudo yum install google-authenticator
 ```
-  * run ```google-authenticator```
+* run ```google-authenticator```
 * Do you want authentication tokens to be time-based (y/n) ```y```
 * Do you want me to update your "/home/sammy/.google_authenticator" file (y/n) ```y```
 * Do you want to disallow multiple uses of the same authentication
