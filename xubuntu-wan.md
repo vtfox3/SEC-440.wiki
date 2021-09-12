@@ -6,4 +6,4 @@ change gateway and dns to wan VIP (10.0.17.109)
   
   
   
-When attempting to ```sudo apt-get update -y``` and ```sudo apt install net-tools``` I keep getting errors saying it cannot connect
+In order to be able to ARP, when attempting to ```sudo apt-get update -y``` and ```sudo apt install net-tools``` I keep getting errors saying it cannot connect. for some reason this works perfectly fine on xubuntu-lan
