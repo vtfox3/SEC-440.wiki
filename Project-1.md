@@ -7,3 +7,5 @@
 ## Configuring [[xubuntu-lan]]
 ---
 ## Configuring [[web01]]
+``` 
+### Reflections
