@@ -21,7 +21,7 @@ yum install httpd
 ```
 
 ## Configuring MFA:  
-Here's the resource I used: https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7
+Here's the resource I used: https://www.linode.com/docs/guides/how-to-use-one-time-passwords-for-two-factor-authentication-with-ssh-on-centos/
 1. install repository
 ```
 sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
@@ -48,9 +48,9 @@ By default, this limits attackers to no more than 3 login attempts every 30s.
 Do you want to enable rate-limiting (y/n) ```y```
 
 3. Configuring OpenSSH
-``` sudo vi /etc/pam.d/sshd``` and add the line "auth required pam_google_authenticator.so nullok"  
+``` sudo vi /etc/pam.d/sshd``` and add the lines "auth required pam_google_authenticator.so nullok" and "auth required pam_unix.so no_warn try_first_pass"  
 ``` sudo vi /etc/ssh/sshd_config``` and uncomment the line "ChallengeResponseAuthentication yes" and comment out "ChallengeResponseAuthentication no"  
-``` sudo systemctl restart sshd.service
+``` sudo systemctl restart sshd.service```
 
 
 use authenticator app on chrome web store
