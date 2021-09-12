@@ -1,0 +1,4 @@
+This was a nice lab to get me back into the swing of things, re-acquainting myself with vcenter and vyos mostly.  
+Adding virtual IP's was pretty cool, I was a bit confused initially as to where these would be used, but upon playing around with it a bit I figured it out. 
+I ran into a few issues while testing to ensure redundancy was working, turns out I had misconfigured vyos2, accidentally configuring networking exactly the same as vyos1 so when vyos1 went down vyos2 was essentially useless. This was an easy fix though.  
+While recording my proof video, I ended up having to re-record it a few times, because when I went to ssh into web01 after shutting down vyos1, web01 was going completely dark. Turns out the network just had to be reset on web01 for it to realize it needed to transition to vyos2. For a while I thought my ssh rules on vyos2 were funky but the issue was on web01's end.
