@@ -3,3 +3,7 @@
 * Default gateway for WAN is 10.0.17.19
 ## redundant-ing
 change gateway and dns to wan VIP (10.0.17.109)
+  
+  
+  
+When attempting to ```sudo apt-get update -y``` and ```sudo apt install net-tools``` I keep getting errors saying it cannot connect
