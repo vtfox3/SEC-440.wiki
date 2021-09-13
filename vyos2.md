@@ -37,6 +37,7 @@ save
 ```
 5. Setting nat rules
 ```
+set nat source rule 10 description "Port Forwarding HTTP from WAN to Web01"
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
