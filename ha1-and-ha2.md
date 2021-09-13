@@ -10,4 +10,5 @@ ethernets:
         addresses: [10.0.6.2]
   version:2
 ```
-make sure to ``` netplan apply ```
+make sure to ``` netplan apply ```  
+**ha2 ip will be 10.0.6.12**
