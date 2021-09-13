@@ -10,3 +10,4 @@ ethernets:
         addresses: [10.0.6.2]
   version:2
 ```
+make sure to ``` netplan apply ```
