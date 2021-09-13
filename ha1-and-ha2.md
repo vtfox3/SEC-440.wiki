@@ -11,4 +11,6 @@ ethernets:
   version:2
 ```
 make sure to ``` netplan apply ```  
-**ha2 ip will be 10.0.6.12**
+**ha2 ip will be 10.0.6.12**  
+edit the hostname of the machine ``` sudo hostnamectl set-hostname ha[#]-james```  
+then edit the hosts file and change the default ubuntu name to the new hostname ``` vi /etc/hosts ```
