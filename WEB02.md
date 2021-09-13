@@ -1,3 +1,4 @@
+**Note: This is the same config as web01**
 ## Networking:  
 Edit connections via nmtui - make sure you activate ens192 connection, sometimes this isn't auto-connected  
 set hostname "web01-james"  
