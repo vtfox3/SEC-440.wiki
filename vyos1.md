@@ -78,15 +78,23 @@ set high-availability vrrp group langroup9 vrid 10
 set high-availability vrrp group langroup9 interface eth1
 set high-availability vrrp group langroup9 virtual-address 10.0.5.1/24
 ```
+opt
+```
+set high-availability vrrp group optgroup9 vrid 20
+set high-availability vrrp group optgroup9 interface eth2
+set high-availability vrrp group optgroup9 virtual address 10.0.6.1
+```
 setting priority - vyos1 will have higher priority than vyos2
 ```
 set high-availability vrrp group langroup9 priority 200
 set high-availability vrrp group wangroup9 priority 200
+set high-availability vrrp group optgroup9 priority 200
 ```
 preemption - if master router fails, preemption delay is the time between the failure and when the master status is transferred to the backup router
 ```
 set high-availability vrrp group wangroup9 preempt-delay 10
 set high-availability vrrp group langroup9 preempt-delay 10
+set high-availability vrrp group optgroup9 preempt-delay 10
 ```
 set dns forwarder for web01 (do the same on vyos2)
 ```
