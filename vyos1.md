@@ -37,6 +37,7 @@ save
 ```
 5. Setting nat rules
 ```
+set nat source rule 10 description "Port Forwarding HTTP from WAN to Web01"
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
@@ -45,6 +46,12 @@ set nat destination rule 10 destination port 80
 set nat destination rule 10  inbound-interface eth0
 set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address 10.0.5.100
+
+set nat source rule 20 description "Port Forwarding SSH from WAN to Web01"
+set nat source rule 20 destination port 22
+set nat source rule 20 inbound-interface eth0
+set nat source rule 20 protocol tcp
+set nat source rule 20 translation address 10.0.5.100
 ```
 6. set static route, dns forwarding, ssh listen address
 ```
