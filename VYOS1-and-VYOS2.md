@@ -1,0 +1,1 @@
+Add "optgroup9" to high availability setup. This config is located in the high-availability section 
