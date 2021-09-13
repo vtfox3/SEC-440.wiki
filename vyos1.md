@@ -82,7 +82,7 @@ opt
 ```
 set high-availability vrrp group optgroup9 vrid 20
 set high-availability vrrp group optgroup9 interface eth2
-set high-availability vrrp group optgroup9 virtual address 10.0.6.1
+set high-availability vrrp group optgroup9 virtual-address 10.0.6.1/24
 ```
 setting priority - vyos1 will have higher priority than vyos2
 ```
