@@ -1,1 +1,1 @@
-Add "optgroup9" to high availability setup. This config is located in the high-availability section [here](https://github.com/vtfox3/SEC-440/wiki/vyos1)
+Add "optgroup9" to high availability setup. This config is located in the high-availability section [here](https://github.com/vtfox3/SEC-440/wiki/vyos1) and [here ](https://github.com/vtfox3/SEC-440/wiki/vyos2)
