@@ -7,6 +7,10 @@ firewall rules
 ```
 firewall-cmd --add-port=80/tcp --permanent
 firewall-cmd --add-port=22/tcp --permanent
+
+systemctl enable httpd
+systemctl start httpd
+systemctl status httpd
 ```
 
 Make sure to secure ssh
