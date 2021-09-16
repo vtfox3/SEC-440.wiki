@@ -18,4 +18,5 @@ make sure to ``` netplan apply ```
 ---
 
 ## Load Balancing:
-https://www.haproxy.com/blog/haproxy-configuration-basics-load-balance-your-servers/
+Reference: https://www.haproxy.com/blog/haproxy-configuration-basics-load-balance-your-servers/
+1) 
