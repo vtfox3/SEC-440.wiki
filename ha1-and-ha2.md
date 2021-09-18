@@ -33,4 +33,4 @@ vi /etc/keepalived.conf
 ```
 ```vi /etc/keepalived/keepalived.conf```  
 [keeplived config](https://github.com/vtfox3/SEC-440/blob/2bfb1081c47d42cee5a39b4126ccb99209479712/keepalived%20config)  
-on ha2 change ip to 10.0.6.10/24
+on ha2 change priority to 50
