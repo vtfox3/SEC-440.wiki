@@ -21,5 +21,4 @@ make sure to ``` netplan apply ```
 Reference: https://www.haproxy.com/blog/haproxy-configuration-basics-load-balance-your-servers/
 1) ```apt install haproxy -y```
 2) ```cp /etc/haproxy/haproxy.cfg /etc/haproxy/haproxy.bak```  
-[[haproxy config file]]
-
+[haproxy config file](https://github.com/vtfox3/SEC-440/blob/4982e08f584f997d81e6fcea5ed42d5ce8d1f581/haproxy%20config%20file)
