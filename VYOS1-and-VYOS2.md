@@ -2,7 +2,8 @@ Add "optgroup9" to high availability setup. This config is located in the high-a
 
 ## Rules for haproxy 1 and 2
 ```
-set nat destination rule 30 destination port 80
-set nat destination rule 30 protocol tcp
-set nat destination rule 30 inbound-interface eth2
+set nat source rule 20 description "OPT to WAN"
+set nat source rule 20 outbound-interface eth0
+set nat source rule 20 source address 10.0.6.0/24
+set nat source rule 20 translation address masquerade
 ```
