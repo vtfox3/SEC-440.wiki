@@ -19,4 +19,7 @@ make sure to ``` netplan apply ```
 
 ## Load Balancing:
 Reference: https://www.haproxy.com/blog/haproxy-configuration-basics-load-balance-your-servers/
-1) 
+1) ```apt install haproxy -y```
+2) ```cp /etc/haproxy/haproxy.cfg /etc/haproxy/haproxy.bak```  
+[[haproxy config]]]
+
