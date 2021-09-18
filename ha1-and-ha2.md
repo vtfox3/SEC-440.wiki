@@ -5,9 +5,9 @@ ethernets:
   ens:160:
     dhcp4: false
     addresses: [10.0.6.11/24]
-    gateway4: 10.0.6.2
+    gateway4: 10.0.6.1
     nameservers: 
-        addresses: [10.0.6.2]
+        addresses: [10.0.6.1]
   version:2
 ```
 make sure to ``` netplan apply ```  
