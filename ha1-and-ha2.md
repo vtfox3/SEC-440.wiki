@@ -32,4 +32,4 @@ apt install keepalived -y
 vi /etc/keepalived.conf
 ```
 ```vi /etc/keepalived/keepalived.conf```
-((keeplived config))[[https://github.com/vtfox3/SEC-440/blob/2bfb1081c47d42cee5a39b4126ccb99209479712/keepalived%20config]]
+[keeplived config](https://github.com/vtfox3/SEC-440/blob/2bfb1081c47d42cee5a39b4126ccb99209479712/keepalived%20config)
