@@ -42,7 +42,7 @@ sudo mkdir -p /srv/www
 sudo chown www-data: /srv/www
 curl https://wordpress.org/latest.tar.gz | sudo -u www-data tar zx -C /srv/www
 ```
-* Configuring Apache for Wordpress
+## Configuring Apache for Wordpress
 ``` sudo vi /etc/apache2/sites-available/wordpress.conf ```
 and input the following:
 ```
