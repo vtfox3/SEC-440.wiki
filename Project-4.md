@@ -60,3 +60,7 @@ and input the following:
     </Directory>
 </VirtualHost>
 ```
+* enable the apache site: ``` sudo a2ensite wordpress ```
+* enable url rewriting: ``` sudo a2enmod rewrite ```
+* disable default site ``` sudo a2dissite 000-default ```
+* reload apache2 ``` sudo service apache2 reload ```
