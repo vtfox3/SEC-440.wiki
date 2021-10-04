@@ -1,2 +1,13 @@
 ## Application Redundancy 
 u1, u2, and u3 should be on the LAN network, next to the webserver, as they are also handling data.
+### Netplan config for u1-3 is as follows, using addresses 103, 104, and 105:
+```
+ethernets:
+  ens:160:
+    dhcp4: false
+    addresses: [10.0.5.103/24]
+    gateway4: 10.0.5.1
+    nameservers: 
+        addresses: [10.0.5.1]
+  version:2
+```
