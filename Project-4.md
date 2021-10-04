@@ -82,3 +82,4 @@ mysql> FLUSH PRIVLIGES;
 
 mysql> quit
 ```
+``` sudo service mysql start ```
