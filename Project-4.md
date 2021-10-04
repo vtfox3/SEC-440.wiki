@@ -11,3 +11,4 @@ ethernets:
         addresses: [10.0.5.1]
   version:2
 ```
+``` sudo netplan apply ```
