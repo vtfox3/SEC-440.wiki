@@ -1,4 +1,5 @@
-## Application Redundancy 
+# Application Redundancy 
+## Configuring the machines
 u1, u2, and u3 should be on the LAN network, next to the webserver, as they are also handling data. 
 * edit the hostname using ``` sudo hostnamectl set-hostname u[#]-james ```
 ### Netplan config for u1-3 is as follows, using addresses 103, 104, and 105:
@@ -14,3 +15,5 @@ ethernets:
 ```
 * ``` sudo netplan apply ```
 * change default ubuntu name in ``` /etc/hosts ``` to hostname
+
+## Installing dependencies for wordpress
