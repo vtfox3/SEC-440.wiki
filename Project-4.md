@@ -64,3 +64,9 @@ and input the following:
 * enable url rewriting: ``` sudo a2enmod rewrite ```
 * disable default site ``` sudo a2dissite 000-default ```
 * reload apache2 ``` sudo service apache2 reload ```
+
+## Creating MySQL database
+* This is necessary to configure wordpress
+```
+sudo mysql -u root
+```
