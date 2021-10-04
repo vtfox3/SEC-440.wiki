@@ -69,4 +69,16 @@ and input the following:
 * This is necessary to configure wordpress
 ```
 sudo mysql -u root
+
+mysql> CREATE DATABASE wordpress;
+
+mysql> CREATE USER wordpress@localhost IDENTIFIED BY '<password>';
+
+mysql> GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER
+ -> ON wordpress.*
+ -> TO wordpress@localhost
+
+mysql> FLUSH PRIVLIGES;
+
+mysql> quit
 ```
