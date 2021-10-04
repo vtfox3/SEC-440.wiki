@@ -1,5 +1,4 @@
 # Application Redundancy 
-https://ubuntu.com/tutorials/install-and-configure-wordpress#5-configure-database
 
 ## Configuring the machines
 u1, u2, and u3 should be on the LAN network, next to the webserver, as they are also handling data. 
