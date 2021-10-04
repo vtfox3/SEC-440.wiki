@@ -6,6 +6,8 @@ I've never been great at scripting, but I had a pretty good time re-learning the
 
 ---
 
+# Timeline 
+
 ## 9/20:
 * Researched ransomware python script concepts
 * Researched asymmetric encryption concepts for python
