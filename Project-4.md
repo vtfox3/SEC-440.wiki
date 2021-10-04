@@ -17,3 +17,21 @@ ethernets:
 * change default ubuntu name in ``` /etc/hosts ``` to hostname
 
 ## Installing dependencies for wordpress
+* installing PHP and Apache
+```
+sudo apt update
+sudo apt install apache2 \
+                 ghostscript \
+                 libapache2-mod-php \
+                 mysql-server \
+                 php \
+                 php-bcmath \
+                 php-curl \
+                 php-imagick \
+                 php-intl \
+                 php-json \
+                 php-mbstring \
+                 php-mysql \
+                 php-xml \
+                 php-zip
+```
