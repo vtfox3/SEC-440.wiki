@@ -5,6 +5,8 @@ This project turned out to be a lot more difficult than we originally thought it
 I've never been great at scripting, but I had a pretty good time re-learning the python language. We ran into some challenges when it came to some of the technical aspects on this project, specifically figuring out how to decrypt the file. **_As of right now, this issue is still unresolved_** 
 
 ---
+I finally got the encryption and decryption to work after a lot of troubleshooting and rewriting. I realized that I left the keygen within the encryption script when I recorded the demonstration, but I ended up separating keygen and encryption afterwards. I decided to use rsync to backup the secret.txt file (could also backup the entire folder but for this demonstration it proved unnecessary) to another machine on the network. So when the file gets encrypted, the original file is still intact on the other machine. 
+---
 
 # Timeline 
 
