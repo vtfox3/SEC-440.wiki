@@ -10,6 +10,7 @@ I finally got the encryption and decryption to work after a lot of troubleshooti
 I realized that I left the keygen within the encryption script when I recorded the demonstration, but I ended up separating keygen and encryption afterwards.  
   
 I decided to use rsync to backup the secret.txt file (could also backup the entire folder but for this demonstration it proved unnecessary) to another machine on the network. So when the file gets encrypted, the original file is still intact on the other machine. 
+
 ---
 
 # Timeline 
