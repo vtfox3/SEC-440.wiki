@@ -20,3 +20,10 @@ I've never been great at scripting, but I had a pretty good time re-learning the
 
 ## 10/3:
 * Worked on python script and fixing errors + group and personal github
+
+## 10/11:
+* re-wrote all python scripts, got asymmetric encryption to work on files
+
+## 10/12:
+* decided on mitigation method, implemented it, and recorded video
+* updated group github including importing new scripts and edited attacker + victim wiki's
