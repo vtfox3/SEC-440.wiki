@@ -11,7 +11,8 @@
   
 2) **Problem:** All network traffic is allowed through firewall.
   
-    * **Solution:** Traffic filtering should be implemented to not allow specific traffic through the firewall. [Best Firewall Practices](https://securityskeptic.typepad.com/the-security-skeptic/firewall-best-practices-egress-traffic-filtering.html)
+    * **Solution:** Traffic filtering should be implemented to not allow specific traffic through the firewall.  
+[Best Firewall Practices](https://securityskeptic.typepad.com/the-security-skeptic/firewall-best-practices-egress-traffic-filtering.html)
   
 3) **Problem:**
   
