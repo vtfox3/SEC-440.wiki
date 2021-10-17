@@ -9,9 +9,9 @@
 
 [DNS bypass vulnerabilities and how to fix them](https://beyondsecurity.com/scan-pentest-network-vulnerabilities-dns-bypass-firewall-rulesudp-53.html) 
   
-2) **Problem:** All network traffic is allowed through firewall, 
+2) **Problem:** All network traffic is allowed through firewall.
   
-    * **Solution:**
+    * **Solution:** Traffic filtering should be implemented to not allow specific traffic through the firewall. [Best Firewall Practices](https://securityskeptic.typepad.com/the-security-skeptic/firewall-best-practices-egress-traffic-filtering.html)
   
 3) **Problem:**
   
