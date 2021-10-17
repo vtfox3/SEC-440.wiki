@@ -1,3 +1,4 @@
+[Group Wiki]()
 ## Ransomware Reflection:
 
 Over the course of this project we ran into a host of issues, ranging from our entire WAN box breaking, to our network adapter somehow... uninstalling itself?  
