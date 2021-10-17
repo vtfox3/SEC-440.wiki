@@ -1,4 +1,4 @@
-[Group Wiki]()
+[Group Wiki](https://github.com/vtfox3/SEC440-Malware-Group-/wiki)
 ## Ransomware Reflection:
 
 Over the course of this project we ran into a host of issues, ranging from our entire WAN box breaking, to our network adapter somehow... uninstalling itself?  
