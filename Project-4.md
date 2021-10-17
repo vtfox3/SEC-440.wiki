@@ -1,3 +1,4 @@
+[[Availability And Redundancy Reflection]]
 # Application Redundancy 
 
 ## Configuring the machines
