@@ -5,7 +5,7 @@
 * [[Project 4]]
 ---
 ## Project Proofs
-* [[Project Proof 1]]
+* [[Project Proofs]]
 ---
 ## Assignments
 [[Assignment 1]]
