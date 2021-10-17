@@ -7,5 +7,4 @@
 ## Project Proofs
 * [[Project Proofs]]
 ---
-## Assignments
-[[Assignment 1]]
+
