@@ -1,7 +1,7 @@
 ## Availability and Redundancy Problem areas in my system architecture:
 1) Problem:
-  * Solution:
+    * Solution:
 2) Problem:
-  * Solution:
+    * Solution:
 3) Problem:
-  * Solution:
+    * Solution:
