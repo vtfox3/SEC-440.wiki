@@ -9,7 +9,7 @@
 
 [DNS bypass vulnerabilities and how to fix them](https://beyondsecurity.com/scan-pentest-network-vulnerabilities-dns-bypass-firewall-rulesudp-53.html) 
   
-2) **Problem:**
+2) **Problem:** All network traffic is allowed through firewall, 
   
     * **Solution:**
   
