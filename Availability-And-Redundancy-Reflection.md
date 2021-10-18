@@ -11,7 +11,7 @@
     * **Solution:** Traffic filtering should be implemented to not allow specific traffic through the firewall.  
 [Best Firewall Practices](https://securityskeptic.typepad.com/the-security-skeptic/firewall-best-practices-egress-traffic-filtering.html)
   
-3) **Problem:** SQL database on u1-u3 machines is vulnerable
+3) **Problem:** SQL databases on u1-u3 machines are vulnerable to vulnerabilities such as SQL injection
   
     * **Solution:** Research SQL security and known vulnerabilities, and implement best-security practices in order to lock down SQL.  
 [Securing SQL](https://docs.microsoft.com/en-us/sql/relational-databases/security/securing-sql-server?view=sql-server-ver15)  
