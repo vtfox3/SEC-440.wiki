@@ -22,3 +22,4 @@ ethernets:
 # Steps:
 
 ## 1. [[Configuring Wordpress]]
+## 2. [[Database Redundancy]]
