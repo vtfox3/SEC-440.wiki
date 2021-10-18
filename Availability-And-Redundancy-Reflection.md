@@ -17,5 +17,6 @@
 3) **Problem:** SQL database on u1-u3 machines is vulnerable
   
     * **Solution:** Research SQL security and known vulnerabilities, and implement best-security practices in order to lock down SQL.  
-[Securing SQL](https://docs.microsoft.com/en-us/sql/relational-databases/security/securing-sql-server?view=sql-server-ver15)
-[Best Security Practices](https://www.computer.org/publications/tech-news/trends/everything-you-need-to-know-about-sql-server-security)
+[Securing SQL](https://docs.microsoft.com/en-us/sql/relational-databases/security/securing-sql-server?view=sql-server-ver15)  
+[Best Security Practices](https://www.computer.org/publications/tech-news/trends/everything-you-need-to-know-about-sql-server-security)  
+[Vulnerabilities](https://owasp.org/www-community/attacks/SQL_Injection)
