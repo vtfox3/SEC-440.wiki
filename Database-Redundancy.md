@@ -1,1 +1,1 @@
-[This Page](https://shift8web.ca/2020/09/how-to-scale-your-wordpress-site-for-enterprise-level-redundancy/) has some good information about scaling WordPress
+[This page](https://shift8web.ca/2020/09/how-to-scale-your-wordpress-site-for-enterprise-level-redundancy/) has some good information about scaling WordPress, and [this page](https://medium.com/@euroart93/wordpress-db-replication-sync-e4729f0730e3) is a guide to database replication and sync
