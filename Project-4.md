@@ -18,6 +18,7 @@ ethernets:
 * ``` sudo netplan apply ```
 * change default ubuntu name in ``` /etc/hosts ``` to hostname
 
+[[Configuring Wordpress]]
 ## Installing dependencies for wordpress
 [This guide](https://ubuntu.com/tutorials/install-and-configure-wordpress#1-overview) was helpful in the installation process: do so on all 3 machines
 * installing PHP and Apache
