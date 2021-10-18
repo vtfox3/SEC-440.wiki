@@ -19,5 +19,6 @@ ethernets:
 * change default ubuntu name in ``` /etc/hosts ``` to hostname
 
 ---
+# Steps:
 
-# [[Configuring Wordpress]]
+## 1. [[Configuring Wordpress]]
