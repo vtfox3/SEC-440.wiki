@@ -85,4 +85,12 @@ mysql> FLUSH PRIVLIGES;
 mysql> quit
 ```
 ``` sudo service mysql start ```
-**So far this is done on u1**
+
+## Configure Wordpress to use database:
+``` sudo -u www-data cp /srv/www/wordpress/wp-config-sample.php /srv/www/wordpress/wp-config.php ```
+and set database creds in config file:
+```
+sudo -u www-data sed -i 's/database_name_here/wordpress/' /srv/www/wordpress/wp-config.php
+sudo -u www-data sed -i 's/username_here/wordpress/' /srv/www/wordpress/wp-config.php
+sudo -u www-data sed -i 's/password_here/<your-password>/' /srv/www/wordpress/wp-config.php
+```
