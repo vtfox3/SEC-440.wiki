@@ -46,3 +46,9 @@ this should return something like this:
 | 22222222-40c4-11e9-92b4-7a4c400acda6 | 192.0.2.2  | ONLINE        |
 +--------------------------------------+-------------+--------------+
 ```
+* verify server 2 has replicated the test database
+``` mysql> SHOW databases; ```  
+which should return something like this:   
+```
+mysql> SHOW databases;
+```
