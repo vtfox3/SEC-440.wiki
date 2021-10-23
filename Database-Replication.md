@@ -61,4 +61,5 @@ mysql> START GROUP_REPLICATION;
 ```   
 * now turn group_replication_bootstrap_group off  
 ``` mysql> SET GLOBAL group_replication_bootstrap_group=OFF; ```  
-* verify status of the group  
+* verify status of the group - query group members  
+``` mysql> SELECT MEMBER_ID, MEMBER_HOST, MEMBER_STATE FROM performance_schema.replication_group_members; ```  
