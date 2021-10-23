@@ -4,7 +4,7 @@ paste this at the end of the file, replace **10.0.5.104** with the address of se
 ``` 
 [mysqld]
 
-server_id=1 
+server_id=2 
 bind-address=0.0.0.0
 gtid_mode=ON 
 enforce_gtid_consistency=ON
