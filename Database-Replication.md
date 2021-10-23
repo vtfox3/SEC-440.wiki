@@ -63,3 +63,11 @@ mysql> START GROUP_REPLICATION;
 ``` mysql> SET GLOBAL group_replication_bootstrap_group=OFF; ```  
 * verify status of the group - query group members  
 ``` mysql> SELECT MEMBER_ID, MEMBER_HOST, MEMBER_STATE FROM performance_schema.replication_group_members; ```  
+this should return something like this:  
+```
++--------------------------------------+-------------+--------------+
+| MEMBER_ID                            | MEMBER_HOST | MEMBER_STATE |
++--------------------------------------+-------------+--------------+
+| 11111111-40c4-11e9-92b4-7a4c400acda6 | 192.0.2.1   | ONLINE       |
++--------------------------------------+-------------+--------------+
+```
