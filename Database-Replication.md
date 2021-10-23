@@ -18,3 +18,5 @@ now exit mysql: ``` mysql> quit; ```
 ---
 
 ## Configure Server 1: 
+edit the config file  
+``` sudo vim /etc/mysql/my.cnf ```
