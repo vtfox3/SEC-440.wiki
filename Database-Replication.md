@@ -14,3 +14,7 @@ enter your mysql server root password
 ``` mysql> SELECT UUID(); ```  
 **make note of the uuid, it will be used when configuring each server**  
 now exit mysql: ``` mysql> quit; ```
+
+---
+
+## Configure Server 1: 
