@@ -48,7 +48,7 @@ this should return something like this:
 +--------------------------------------+-------------+--------------+
 | MEMBER_ID                            | MEMBER_HOST | MEMBER_STATE |
 +--------------------------------------+-------------+--------------+
-| 11111111-40c4-11e9-92b4-7a4c400acda6 | 192.0.2.1   | ONLINE       |
+| 11111111-40c4-11e9-92b4-7a4c400acda6 | 10.0.5.103   | ONLINE       |
 +--------------------------------------+-------------+--------------+
 ```
 * make a test database to make sure it carries over to the other servers later
