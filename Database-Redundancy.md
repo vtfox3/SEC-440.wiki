@@ -11,3 +11,7 @@ backend mysql_back
     server u2 10.0.5.104:3306 check
     server u3 10.0.5.105:3306 check
 ```
+
+---
+
+## VYOS port forwarding
