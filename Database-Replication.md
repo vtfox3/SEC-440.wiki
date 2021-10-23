@@ -71,3 +71,19 @@ this should return something like this:
 | 11111111-40c4-11e9-92b4-7a4c400acda6 | 192.0.2.1   | ONLINE       |
 +--------------------------------------+-------------+--------------+
 ```
+* make a test database to make sure it carries over to the other servers later
+``` mysql> CREATE DATABASE test_db; ```  
+and switch to the database  
+``` mysql> USE test_db; ```  
+within the db create a test table  
+``` mysql> CREATE TABLE test_tbl (employee_id INT PRIMARY KEY, employee_name VARCHAR(30) NOT NULL) Engine = InnoDB; ```  
+now confirm the table exists:  
+``` mysql> SHOW TABLES; ```  
+which should result in something like this:  
+```
++----------------------------+
+| Tables_in_test_replication |
++----------------------------+
+| test_tbl                   |
++----------------------------+
+```
