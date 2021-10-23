@@ -19,4 +19,24 @@ now exit mysql: ``` mysql> quit; ```
 
 ## Configure Server 1: 
 edit the config file  
-``` sudo vim /etc/mysql/my.cnf ```
+``` sudo vim /etc/mysql/my.cnf ```  
+paste this at the end of the file, replace 10.0.5.103 with the address of server 1, 5.104 and 5.105 with server 2 and 3 respectively, and loose-group_replication_group_name with the UUID you noted earlier:  
+``` 
+[mysqld]
+
+server_id=1 
+bind-address=0.0.0.0
+gtid_mode=ON 
+enforce_gtid_consistency=ON
+binlog_checksum=NONE
+
+plugin_load_add='group_replication.so'
+group_replication_single_primary_mode=OFF
+loose-group_replication_group_name="00000000-1111-2222-3333-444444444444"
+loose-group_replication_start_on_boot=OFF
+loose-group_replication_local_address= "10.0.5.103:33061"
+loose-group_replication_group_seeds="10.0.5.103:33061, 10.0.5.104:33061, 10.0.5.105:33061"
+loose-group_replication_bootstrap_group=OFF
+report_host=10.0.5.103
+```
+save and close
