@@ -45,7 +45,7 @@ save and close
 ## Create a replication user:
 login to mysql on server 1  
 ``` $ sudo mysql -u root -p ```  
-create the replication user: **replace EXAMPLE_PASSWORD** with your own password  
+* create the replication user: **replace EXAMPLE_PASSWORD** with your own password  
 ```
 mysql> SET SQL_LOG_BIN=0;
 mysql> CREATE USER 'replication_user'@'%' IDENTIFIED WITH mysql_native_password BY 'EXAMPLE_PASSWORD';
@@ -54,8 +54,11 @@ mysql> FLUSH PRIVILEGES;
 mysql> SET SQL_LOG_BIN=1;
 mysql> CHANGE MASTER TO MASTER_USER='replication_user', MASTER_PASSWORD='EXAMPLE_PASSWORD' FOR CHANNEL 'group_replication_recovery';
 ```
-bootstrap GRP on srv 1  
+* bootstrap GRP on srv 1  
 ```
 mysql> SET GLOBAL group_replication_bootstrap_group=ON;
 mysql> START GROUP_REPLICATION;
 ```   
+* now turn group_replication_bootstrap_group off  
+``` mysql> SET GLOBAL group_replication_bootstrap_group=OFF; ```  
+* verify status of the group  
