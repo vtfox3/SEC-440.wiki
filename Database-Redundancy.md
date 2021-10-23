@@ -19,6 +19,8 @@ backend mysql_back
 
 ## VYOS port forwarding
 
+make sure to do this on both vyos machines
+
 ```
 set nat destination rule 30 description "port forwarding mysql to replications"
 set nat destination rule 30 destination port 33061
