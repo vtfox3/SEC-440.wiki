@@ -12,4 +12,5 @@
 enter your mysql server root password  
 * generate the uuid  
 ``` mysql> SELECT UUID(); ```  
-**make note of the uuid, it will be used when configuring each server**
+**make note of the uuid, it will be used when configuring each server**  
+now exit mysql: ``` mysql> quit; ```
