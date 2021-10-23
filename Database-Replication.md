@@ -42,3 +42,15 @@ report_host=10.0.5.103
 save and close  
 * restart mysql server to apply changes  
 ``` sudo service mysql restart ``` 
+## Create a replication user:
+login to mysql on server 1  
+``` $ sudo mysql -u root -p ```  
+create the replication user: **replace EXAMPLE_PASSWORD** with your own password  
+```
+mysql> SET SQL_LOG_BIN=0;
+mysql> CREATE USER 'replication_user'@'%' IDENTIFIED WITH mysql_native_password BY 'EXAMPLE_PASSWORD';
+mysql> GRANT REPLICATION SLAVE ON *.* TO 'replication_user'@'%';
+mysql> FLUSH PRIVILEGES;
+mysql> SET SQL_LOG_BIN=1;
+mysql> CHANGE MASTER TO MASTER_USER='replication_user', MASTER_PASSWORD='EXAMPLE_PASSWORD' FOR CHANNEL 'group_replication_recovery';
+```
