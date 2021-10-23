@@ -54,3 +54,8 @@ mysql> FLUSH PRIVILEGES;
 mysql> SET SQL_LOG_BIN=1;
 mysql> CHANGE MASTER TO MASTER_USER='replication_user', MASTER_PASSWORD='EXAMPLE_PASSWORD' FOR CHANNEL 'group_replication_recovery';
 ```
+bootstrap GRP on srv 1  
+```
+mysql> SET GLOBAL group_replication_bootstrap_group=ON;
+mysql> START GROUP_REPLICATION;
+```   
