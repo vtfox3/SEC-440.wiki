@@ -9,3 +9,7 @@
 ## Generate the Group Replication Name:  
 * on server 1 log into mysql as root  
 ``` $ sudo mysql -u root -p ```  
+enter your mysql server root password  
+* generate the uuid  
+``` mysql> SELECT UUID(); ```  
+** make note of the uuid, it will be used when configuring each server **
