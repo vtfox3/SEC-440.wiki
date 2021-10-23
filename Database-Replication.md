@@ -40,5 +40,5 @@ loose-group_replication_bootstrap_group=OFF
 report_host=10.0.5.103
 ```
 save and close  
-* restart mysql server to apply changes
+* restart mysql server to apply changes  
 ``` sudo service mysql restart ``` 
