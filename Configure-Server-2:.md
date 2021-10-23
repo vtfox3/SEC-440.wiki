@@ -50,5 +50,19 @@ this should return something like this:
 ``` mysql> SHOW databases; ```  
 which should return something like this:   
 ```
-mysql> SHOW databases;
++--------------------+
+| Database           |
++--------------------+
+| test_db            |
++--------------------+
+``` 
+* confirm the test table also exists on srv 2  
+```
+mysql> SHOW TABLES;
+
++----------------------------+
+| Tables_in_test_replication |
++----------------------------+
+| test_tbl                   |
++----------------------------+
 ```
