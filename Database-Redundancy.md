@@ -18,3 +18,15 @@ backend mysql_back
 ---
 
 ## VYOS port forwarding
+
+```
+set nat destination rule 30 description "port forwarding mysql to replications"
+set nat destination rule 30 destination port 33061
+set nat destination rule 30 inbound-interface eth1
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.6.10
+set nat destination rule 30 translation port 33061
+
+commit
+save
+```
