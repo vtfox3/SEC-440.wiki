@@ -17,7 +17,7 @@ now exit mysql: ``` mysql> quit; ```
 
 ---
 
-## Configure Server 1: 
+## [[Configure Server 1:]]
 edit the config file  
 ``` sudo vim /etc/mysql/my.cnf ```  
 paste this at the end of the file, replace **10.0.5.103** with the address of server 1, **5.104** and **5.105** with server 2 and 3 respectively, and **loose-group_replication_group_name** with the UUID you noted earlier:  
