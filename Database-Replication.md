@@ -2,12 +2,10 @@
 **[This one](https://www.vultr.com/docs/configure-mysql-group-replication-on-ubuntu-20-04) is the one I used**
 
 ## Installing MySQL server:
-install mysql-server:
-``` $ sudo apt install mysql-server ```
-set a root password
-``` $ sudo mysql_secure_installation ```
-## Generate the Group Replication Name:
-on server 1 log into mysql as root
-``` $ sudo mysql -u root -p ```
-
- 
+* install mysql-server:  
+``` $ sudo apt install mysql-server ```  
+* set a root password  
+``` $ sudo mysql_secure_installation ```  
+## Generate the Group Replication Name:  
+* on server 1 log into mysql as root  
+``` $ sudo mysql -u root -p ```  
