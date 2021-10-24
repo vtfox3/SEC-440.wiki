@@ -28,3 +28,4 @@ now exit mysql: ``` mysql> quit; ```
 ## [[Configure Server 3:]]
 
 ---
+I got all of this to work but I broke it somehow, here's [evidence](https://github.com/vtfox3/SEC-440/issues/1#issue-1034293074) that it worked at one point
