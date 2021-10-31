@@ -10,4 +10,6 @@
    * Choose ``` Ubuntu Server 20.04 LTS (HVM), SSD Volume Type - ami-09e67e426f25ce0d7 (64-bit x86) / ami-00d1ab6b335f217cf (64-bit Arm) ```
    * t2 micro
    * default instance details
-   * create a SEC440 F21 keypair and upload it to xubuntu-lan 
+   * create a SEC440 F21 keypair and upload it to xubuntu-lan: Name the keypair ``` aws-sec440-f21 ```
+   * launch the instance 
+To connect click on the instance name -> connect -> this gives you exact instructions on how to ssh in
