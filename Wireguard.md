@@ -11,5 +11,6 @@
    * t2 micro
    * default instance details
    * create a SEC440 F21 keypair and upload it to xubuntu-lan: Name the keypair ``` aws-sec440-f21 ```
-   * launch the instance 
+   * launch the instance   
+  
 To connect click on the instance name -> connect -> this gives you exact instructions on how to ssh in
