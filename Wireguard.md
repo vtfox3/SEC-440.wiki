@@ -7,3 +7,6 @@
 2) Select AWS Console
 3) Under "Build a solution" choose "Launch a virtual machine with EC2"
    * Choose ``` Ubuntu Server 20.04 LTS (HVM), SSD Volume Type - ami-09e67e426f25ce0d7 (64-bit x86) / ami-00d1ab6b335f217cf (64-bit Arm) ```
+   * t2 micro
+   * default instance details
+   * create a SEC440 F21 keypair and upload it to xubuntu-lan **NOTE: I recommend logging into aws on the xubuntu-lan machine to download this key, meaning complete this entire process from within the web browser of the lan machine**
