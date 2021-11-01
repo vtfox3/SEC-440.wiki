@@ -14,5 +14,43 @@
    * launch the instance   
   
 To connect click on the instance name -> connect -> this gives you exact instructions on how to ssh in
-4) Once you're in the aws machine: ``` chmod 400 Desktop/aws-sec440-f21.pem ```  
+4) To SSH into the AWS machine:  
+``` chmod 400 Desktop/aws-sec440-f21.pem ```  
 ``` ssh -i Desktop/aws-sec440-f21.pem ubuntu@ec2-3-88-197-168.compute-1.amazonaws.com ```
+
+## Wireguard and VPN installation:
+1) On both aws and xubuntu do the following to install wireguard:
+```
+sudo apt-get update
+sudo apt-get install wireguard
+```
+2) On both aws and xubuntu do the following to create a keypair:
+```
+sudo -i
+cd /etc/wireguard
+umask 077; wg genkey | tee privatekey | wg pubkey > publickey
+```
+## Configuration on AWS:
+```
+ip link add wg0 type wireguard
+ip addr add 10.0.101.1/24 dev wg0
+wg set wg0 private-key privatekey
+wg set wg0 listen-port 51900
+ip link set wg0 up
+```
+## Configuration on Xubuntu:
+```
+ip link add wg0 type wireguard
+ip addr add 10.0.101.2/24 dev wg0
+wg set wg0 private-key privatekey
+wg set wg0 listen-port 51900
+ip link set wg0 up
+```
+1) To configure xubuntu-lan to be a peer on AWS, copy the public key from xubuntu and paste it into the following command:
+```
+wg set wg0 peer (xubunut public key goes here) allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900
+```
+2) To configure AWS to be a peer on xubuntu-lan, copy the public key from AWS and paste it into the following command:
+```
+wg set wg0 peer (aws public key goes here) allowed-ips 10.0.101.1/32 endpoint (name of aws computer goes here):51900
+``` 
