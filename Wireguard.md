@@ -54,3 +54,33 @@ wg set wg0 peer (xubunut public key goes here) allowed-ips 10.0.101.2/32 endpoin
 ```
 wg set wg0 peer (aws public key goes here) allowed-ips 10.0.101.1/32 endpoint (name of aws computer goes here):51900
 ``` 
+## Inbound rules on AWS:
+To edit these, click on the name of the instance -> select security tab -> security groups -> edit inbound rules:
+1) add "custom udp" rule with the port 51900
+## Save configs on both xubuntu and aws:
+``` wg showconf wg0 | tee /etc/wireguard/wg0.conf ```
+2) addresses are not saved using showconfig so you need to edit the wg0.conf file to add them:
+On aws:   
+```
+[Interface]
+ListenPort = 51900
+PrivateKey = (private key here)
+Address = 10.0.101.1
+[Peer]
+PublicKey = (paste the public key of xubuntu-lan here)
+AllowedIPs = 10.0.101.2/32
+Endpoint = 10.0.5.6:51900
+```
+On xubuntu-lan
+```
+[Interface]
+ListenPort = 51900
+PrivateKey = (private key here)
+Address = 10.0.101.2
+[Peer]
+PublicKey = (paste the public key of aws here)
+AllowedIPs = 10.0.101.1/32
+Endpoint = (aws public ipv4 dns address):51900
+PersistentKeepAlive = 25
+```
+### you should be able to ssh from aws to xubuntu-lan ``` ssh champuser@10.0.101.2 ```
