@@ -14,5 +14,5 @@
    * launch the instance   
   
 To connect click on the instance name -> connect -> this gives you exact instructions on how to ssh in
-4) Once you're in, ``` chmod 400 Desktop/aws-sec440-f21.pem ```  
+4) Once you're in the aws machine: ``` chmod 400 Desktop/aws-sec440-f21.pem ```  
 ``` ssh -i Desktop/aws-sec440-f21.pem ubuntu@ec2-3-88-197-168.compute-1.amazonaws.com ```
