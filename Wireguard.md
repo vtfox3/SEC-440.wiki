@@ -101,6 +101,36 @@ curl httpL//10.0.101.1:8888
 ## forwarding aws to rocky via xubuntu-lan
 * on aws edit the ```wg0.conf``` file in ```/etc/wireguard/``` to include the network address of rocky
 ```
-AllowedIps = 10.0.6.0/24  _(or in my case rocky is on lan so 10.0.5.0/24)_
+AllowedIps = 10.0.6.0/24  (or in my case rocky is on lan so 10.0.5.0/24)
 ``` 
- 
+### Your final wg0.conf file on xubuntu-lan should look like the following:
+```
+[Interface]
+ListenPort = 51900
+PrivateKey = HIDDEN
+Address = 10.0.101.2
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j
+ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j
+ACCEPT; iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE
+[Peer]
+PublicKey = tBsGnPUqj7LaB9xZBrJ4905I6Rj0qioINpUagBW0418=
+AllowedIPs = 10.0.101.1/32
+Endpoint = ec2-3-88-197-168.compute-1.amazonaws.com:51900
+PersistentKeepAlive = 25
+```
+### Your final wg0.conf file on aws should look like the following:
+```
+[Interface]
+ListenPort = 51900
+PrivateKey = HIDDEN
+Address = 10.0.101.1
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j
+ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j
+ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
+[Peer]
+PublicKey = CHOgWp7S4aBVvdk/8pYac9nfTYqvjWTVJLnupOHaulM=
+AllowedIPs = 10.0.101.2/32, 10.0.6.0/24
+Endpoint = 10.0.5.6:51900
+```
