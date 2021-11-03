@@ -101,6 +101,6 @@ curl httpL//10.0.101.1:8888
 ## forwarding aws to rocky via xubuntu-lan
 * on aws edit the ```wg0.conf``` file in ```/etc/wireguard/``` to include the network address of rocky
 ```
-AllowedIps = 10.0.6.0/24  (or in my case rocky is on lan so _10.0.5.0/24_)
+AllowedIps = 10.0.6.0/24  (or in my case rocky is on lan so _10.0.5.0/24_ )
 ``` 
  
