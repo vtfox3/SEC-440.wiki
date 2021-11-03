@@ -84,3 +84,23 @@ Endpoint = (aws public ipv4 dns address):51900
 PersistentKeepAlive = 25
 ```
 ### you should be able to ssh from aws to xubuntu-lan ``` ssh champuser@10.0.101.2 ```
+
+## xubuntu-lan to aws over arbitrary port:
+* _shows that connections traverse udp tunnel_  
+* On AWS:  
+```
+mkdir test
+cd test
+echo "test for port 8888" > index.html
+python3 -m http.server 8888
+```
+* on xubuntu-lan
+```
+curl httpL//10.0.101.1:8888
+```
+## forwarding aws to rocky via xubuntu-lan
+* on aws edit the ```wg0.conf``` file in ```/etc/wireguard/``` to include the network address of rocky
+```
+AllowedIps = 10.0.6.0/24  (or in my case rocky is on lan so _10.0.5.0/24_)
+``` 
+ 
