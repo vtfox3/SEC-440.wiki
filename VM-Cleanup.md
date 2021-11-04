@@ -26,6 +26,7 @@ delete high-availability
    * Default Gateway: 10.0.5.1
    * DNS server: 10.0.5.1
 * now ping google and other boxes to make sure it works
+* install and set up nginx and edit local firewall
 ``` 
 sudo yum install nginx 
 systemctl enable nginx
