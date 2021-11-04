@@ -15,3 +15,7 @@ Check this with:
 ``` 
 show service dns forwarding listen-address 
 ```  
+* completely remove high-availability:
+```
+delete high-availability 
+```
