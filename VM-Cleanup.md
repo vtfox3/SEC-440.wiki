@@ -19,3 +19,17 @@ show service dns forwarding listen-address
 ```
 delete high-availability 
 ```
+## Configuring Rocky1:
+* rocky1 is supposed to be on the OPT network but I could only get it working on the LAN network
+* configure network using nmtui
+   * IP = 10.0.5.50/24
+   * Default Gateway: 10.0.5.1
+   * DNS server: 10.0.5.1
+* now ping google and other boxes to make sure it works
+``` 
+sudo yum install nginx 
+systemctl enable nginx
+systemctl start nginx
+firewall-cmd --zone=public --add-port=80/tcp --permanent
+firewall-cmd --reload
+```
