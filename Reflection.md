@@ -1,1 +1,3 @@
 This project was b.r.u.t.a.l.  I had to restart three times after breaking my "u" machines (luckily I had a snapshot)
+
+I ended up sorting out the majority of my issues with this lab, most were due to configuration file errors, but the one issue I couldn't solve was the inability to curl the address of my "rocky" machine. I tried everything I could think of, including having classmates look over my configurations, and moving rocky on to the local network. None of these fixed the problem. This also happened to be the last step of the lab :( 
