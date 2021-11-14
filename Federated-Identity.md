@@ -4,5 +4,6 @@ Pre-Setup:
 ## Oauth App Creation:
 * In Github, go to Settings -> Developer Settings -> Oauth Apps -> New App
 * Make a new app
+  * Name the app appropriately -- I went with ``` oauth-f21 ```
   * Homepage URL ``` https://127.0.0.1:5000 ```
   * Callback URL ``` https://127.0.0.1:5000/callback ```
