@@ -8,3 +8,4 @@ Pre-Setup:
   * Homepage URL ``` https://127.0.0.1:5000 ```
   * Callback URL ``` https://127.0.0.1:5000/callback ```
   * Generate and copy client secret to a safe place
+
