@@ -29,5 +29,15 @@ netsh interface ipv4 show inter
 ``` 
 netsh interface ipv4 set interface [first number] dadtransmits=0 store=persistent 
 ```
-* Set DNS ``` netsh``` --> ``` interface show ip config ``` --> ``` interface ip set dns "Ethernet0" static [DNS address]
+* Set DNS 
+``` 
+netsh
+``` --> 
+``` 
+interface show ip config 
+``` 
+--> 
+```
+interface ip set dns "Ethernet0" static [DNS address] 
+```
 * Joining the domain: ``` netdom.exe join %computername% /domain:DomainName /UserD:DomainName\UserName /PasswordD:Password ```
