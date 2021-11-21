@@ -1,0 +1,1 @@
+1) Join the james.local domain --> in windows search bar "domain" --> click "Show which domain your computer is on" --> and change the domain to james.local
