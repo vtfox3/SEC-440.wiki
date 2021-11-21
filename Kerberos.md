@@ -1,4 +1,4 @@
-## FS01:  
+## [[FS01]]:  
 All of the configurations for this machine are done in the command line:
 * Turn updates to manual --> select otion #5
 ```
