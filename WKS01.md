@@ -1,1 +1,2 @@
-1) Join the james.local domain --> in windows search bar "domain" --> click "Show which domain your computer is on" --> and change the domain to james.local
+1) Address is 10.0.5.10, gateway is 10.0.5.2, dns is 10.0.5.5
+2) Join the james.local domain --> in windows search bar "domain" --> click "Show which domain your computer is on" --> and change the domain to james.local
