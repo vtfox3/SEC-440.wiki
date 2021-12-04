@@ -12,3 +12,4 @@
 * [[Wireguard]]
 * [[Federated Identity]]
 * [[Kerberos]]
+* [[Windows Admin Center]]
