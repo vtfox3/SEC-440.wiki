@@ -39,3 +39,14 @@ This will open the windows installer
 5. Add functionality 
 * Click the gear button in the top right corner
 * Scroll down to extensions and select the Active Directory extension and select install
+
+---
+
+## Enable Remote management
+6. Click on MGMT01 server to gain access to it
+* Open the Services app --> Windows Remote Management (you can use search bar) and start it. Do the same for Remote Desktop Services
+7. Open Firewall app
+* Enable inbound rules that allow Windows Remote Management 
+* Enable inbound RDP rule
+* Enable Remote Desktop from an administrator account by going to Settings --> System --> Remote Desktop --> Select "Allow" and save
+* Reconnect with WAC and attempt using RDP
