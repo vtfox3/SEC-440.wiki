@@ -28,3 +28,4 @@ interface ip set dns "Ethernet0" static 10.0.5.5
 ```
 5. On one of the Windows machines open browser and go to ``` https://fs01.james.local:443 ```
 * on here go to "+Add" --> "Servers" and enter server names (both windows machines [wks01 and mgmt01])
+6. Add functionality 
