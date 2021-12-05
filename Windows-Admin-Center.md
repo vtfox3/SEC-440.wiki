@@ -48,5 +48,5 @@ This will open the windows installer
 7. Open Firewall app
 * Enable inbound rules that allow Windows Remote Management 
 * Enable inbound rules that allow Remote Desktop
-* Enable Remote Desktop from an administrator account by going to Settings --> System --> Remote Desktop --> Select "Allow" and save
+* Enable Remote Desktop from an administrator account by going to Settings --> System --> Remote Desktop --> Select "Allow" and save (DO THIS WITHIN BOTH FS01 AND MGMT01 MACHINES VIA WAC)
 * Reconnect with WAC and attempt using RDP
