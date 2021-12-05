@@ -43,4 +43,4 @@ interface ip set dns "Ethernet0" static 10.0.5.5
 
 6. Add functionality 
 * Click the gear button in the top right corner
-* Scroll down to the Active Directory extension
+* Scroll down to extensions and select the Active Directory extension
