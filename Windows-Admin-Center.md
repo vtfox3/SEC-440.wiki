@@ -1,4 +1,9 @@
-### NOTE: I had to change the dns from 10.0.5.5 to 8.8.8.8 on fs01 to allow it to curl the website to grab the WAC download. I used [this guide](https://www.youtube.com/watch?v=fboPsTalDb8) to get it to work. The following commands are important:
+### NOTE: I had to change the dns from 10.0.5.5 to 8.8.8.8 on fs01 to allow it to curl the website to grab the WAC download.
+* to change dns:
+```
+interface ip set dns "Ethernet0" static 8.8.8.8
+```
+I used [this guide](https://www.youtube.com/watch?v=fboPsTalDb8) to get it to work. The following commands are important:
 * enter powershell
 ```
 powershell
@@ -16,3 +21,8 @@ Start-BitsTransfer -Source $url -Destination $output
 msiexec /i wc.msi
 ```
 This will open the windows installer
+
+* After the install is done, on fs01 change the dns back to 10.0.5.5
+```
+interface ip set dns "Ethernet0" static 10.0.5.5
+```
