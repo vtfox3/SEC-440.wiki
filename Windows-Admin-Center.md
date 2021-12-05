@@ -11,5 +11,8 @@ $ouput = "$PSScriptRoot\wc.msi"
 Import-Module BitsTransfer
 Start-BitsTransfer -Source $url -Destination $output
 ```
-
-1. Installing Windows Admin Center will happen on the Windows Server Core machine, so all installation will happen through the command line.
+* Traverse to C:\\
+```
+msiexec wc.msi
+```
+This will open the windows installer
