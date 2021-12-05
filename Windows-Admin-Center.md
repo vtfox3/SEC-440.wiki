@@ -1,5 +1,5 @@
-### NOTE: I had to change the dns from 10.0.5.5 to 8.8.8.8 on fs01 to allow it to curl the website to grab the WAC download.
-1. to change dns:
+### NOTE: I had to the secondary dns of 8.8.8.8 on fs01 to allow it to curl the website to grab the WAC download.
+1. to add secondary dns:
 ```
 netsh interface ip add dns "Ethernet0" 8.8.8.8 index=2
 ```
