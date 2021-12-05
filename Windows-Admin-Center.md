@@ -8,11 +8,11 @@ interface ip set dns "Ethernet0" static 8.8.8.8
 ```
 powershell
 ```
-3. enter the following - one per line
 
 ---
 
 ## Installing Windows Admin Center:  
+3. enter the following - one per line
 ```
 $url = "https://aka.ms/WACDownload"
 $ouput = "$PSScriptRoot\wc.msi"
@@ -42,3 +42,5 @@ interface ip set dns "Ethernet0" static 10.0.5.5
 ## AD-DS extensions
 
 6. Add functionality 
+* Click the gear button in the top right corner
+* Scroll down to the Active Directory extension
