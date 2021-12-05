@@ -47,6 +47,6 @@ This will open the windows installer
 * Open the Services app --> Windows Remote Management (you can use search bar) and start it. Do the same for Remote Desktop Services
 7. Open Firewall app
 * Enable inbound rules that allow Windows Remote Management 
-* Enable inbound RDP rule
+* Enable inbound rules that allow Remote Desktop
 * Enable Remote Desktop from an administrator account by going to Settings --> System --> Remote Desktop --> Select "Allow" and save
 * Reconnect with WAC and attempt using RDP
