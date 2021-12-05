@@ -12,7 +12,7 @@ powershell
 
 ---
 
-## Installation:  
+## Installing Windows Admin Center:  
 ```
 $url = "https://aka.ms/WACDownload"
 $ouput = "$PSScriptRoot\wc.msi"
