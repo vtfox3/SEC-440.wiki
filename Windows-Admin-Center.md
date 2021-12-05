@@ -13,6 +13,6 @@ Start-BitsTransfer -Source $url -Destination $output
 ```
 * Traverse to C:\\
 ```
-msiexec wc.msi
+msiexec /i wc.msi
 ```
 This will open the windows installer
