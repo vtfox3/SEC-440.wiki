@@ -46,7 +46,7 @@ This will open the windows installer
 6. Click on MGMT01 server to gain access to it
 * Open the Services app --> Windows Remote Management (you can use search bar) and start it. Do the same for Remote Desktop Services
 7. Open Firewall app
-* Enable inbound rules that allow Windows Remote Management 
-* Enable inbound rules that allow Remote Desktop
+* Enable inbound rules that allow Windows Remote Management - for wks01 change these rules locally on that box
+* Enable inbound rules that allow Remote Desktop - locally on wks01 as well
 * Enable Remote Desktop from an administrator account by going to Settings --> System --> Remote Desktop --> Select "Allow" and save (DO THIS WITHIN BOTH FS01 AND MGMT01 MACHINES VIA WAC)
 * Reconnect with WAC and attempt using RDP
