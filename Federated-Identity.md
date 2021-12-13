@@ -23,3 +23,15 @@ source venv/bin/activate
 pip3 install wheel
 ```
 
+---
+
+## Requirements.txt file 
+* Make this file within the /oauth-lab/ folder
+```
+requests==2.21.0
+Flask==1.0.2
+oauthlib==3.0.1
+requests_oauthlib
+pyOpenSSL==19.0.0
+Flask-Login==0.4.1
+```
