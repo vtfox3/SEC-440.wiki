@@ -51,3 +51,5 @@ python3 app.py
 I've done this lab two times now, both times I've run into some major issues. The first time got through the entire setup only to find out I was unable to install wireshark. This put a block in completing the lab.
 
 This second time, at the very end of the semester, I'm running into a whole host of new issues. When I run ```python3 app.py``` I get traceback errors to lines within the file not being comprehendible. My code is exactly what it should be so I have no clue why this is. However this time I had no trouble installing wireshark :)
+Update:
+My creds.json file was missing commas after each line, and I had placed comments at the top of the file which rendered it useless. DELETE comments from .json files before running!
