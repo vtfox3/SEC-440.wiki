@@ -44,3 +44,11 @@ pip3 install -r requirements.txt
 ```
 python3 app.py
 ```
+
+---
+
+## Reflection:
+I've done this lab two times now, both times I've run into some major issues. The first time got through the entire setup only to find out I was unable to install wireshark. This put a block in completing the lab.
+This second time, at the very end of the semester, I'm running into a whole host of new issues.
+
+When 
