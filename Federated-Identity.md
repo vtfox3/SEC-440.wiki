@@ -35,3 +35,12 @@ requests_oauthlib
 pyOpenSSL==19.0.0
 Flask-Login==0.4.1
 ```
+
+* Install requirements.txt file
+```
+pip3 install -r requirements.txt
+```
+* Run app.py
+```
+python3 app.py
+```
