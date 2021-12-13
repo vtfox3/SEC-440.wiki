@@ -9,3 +9,17 @@ Pre-Setup:
   * Callback URL ``` https://127.0.0.1:5000/callback ```
   * Generate and copy client secret to a safe place
 
+---
+
+## Creating the python app:
+```
+sudo apt update
+sudo apt install -y build-essential python3-pip libffi-dev python3-dev python3-setuptools libssl-dev
+sudo apt install python3.8-venv
+
+mkdir oauth-lab
+python3 -m venv venv
+source venv/bin/activate
+pip3 install wheel
+```
+
